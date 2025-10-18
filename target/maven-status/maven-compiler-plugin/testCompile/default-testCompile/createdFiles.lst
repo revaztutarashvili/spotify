@@ -1,0 +1,10 @@
+com/revaztutarashvili/spotify/service/impl/AlbumServiceImplTest.class
+com/revaztutarashvili/spotify/service/impl/SongServiceImplTest.class
+com/revaztutarashvili/spotify/service/impl/AuthServiceImplTest.class
+com/revaztutarashvili/spotify/service/impl/UserServiceImplTest.class
+com/revaztutarashvili/spotify/service/impl/AdminServiceImplTest.class
+com/revaztutarashvili/spotify/service/impl/EmailServiceImplTest.class
+com/revaztutarashvili/spotify/service/impl/ReportServiceImplTest.class
+com/revaztutarashvili/spotify/SpotifyApplicationTests.class
+com/revaztutarashvili/spotify/service/impl/PlaylistServiceImplTest.class
+com/revaztutarashvili/spotify/service/impl/ArtistServiceImplTest.class
