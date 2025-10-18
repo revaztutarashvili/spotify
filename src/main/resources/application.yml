@@ -5,12 +5,12 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/spotify_db
     username: postgres
-    password: 953012
+    password: {YOOUR PASSWORD}
     driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
-      ddl-auto: update
+      ddl-auto: create
     show-sql: true
     properties:
       hibernate:
@@ -20,8 +20,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username: revaztutarashvili@gmail.com
-    password: slijgrylnljwmufs
+    username: {YOUR EMAIL}
+    password: {YOUR 16 SYMBOL MAIL PASSWORD}
     properties:
       mail:
         smtp:
@@ -37,7 +37,7 @@ logging:
     org.hibernate: ERROR
 
 jwt:
-  secret: 'wert132rSecuritywordistoohardtoguessbecouseitisveryspecial199245'
+  secret: '{YOUR 64 SYMBOL SECRET KEY}'
   expiration: 86400000
 
 spotify:
