@@ -41,18 +41,20 @@ This project is a backend application developed with Spring Boot that mimics som
 ## how to test application:
 1. create DB by name :  "spotify_db" ; 
 2. set your db password in .Yml file;
-4. ddl-auto: "create" change by "update" to do not lost data(user/artist accounts, playlists ect..)
-5. set JWT_SECRET : minimum 64 symbol;
-6. set MAIL_USERNAME and MAIL_PASSWORD: there is instruction how to generate google app 16 symbol password: 
--  https://support.google.com/accounts/answer/185833?authuser=1
-7. you can login as a admin:
+3. ddl-auto: "create" change by "update" to do not lost data(user/artist accounts, playlists ect..)
+4. set JWT_SECRET : minimum 64 symbol;
+5. email verify for sign up and login:
+- set MAIL_USERNAME and MAIL_PASSWORD: there is instruction how to generate google app 16 symbol password: 
+  - https://support.google.com/accounts/answer/185833?authuser=1
+6. you can login as a admin:
 -               username : admin ; 
 -               password: admin123 ;
-8. also you can sign up as artist or customer. verify your mail, and login. 
+7. also you can sign up as artist or customer. verify your mail, and login. 
 
 # all endpoints:
 <img width="1421" height="627" alt="user controller" src="https://github.com/user-attachments/assets/daae44c3-6994-4ea0-8910-a381bed2d57b" />
 <img width="1429" height="516" alt="ARTIST MANAGEMENT CONTROLLER" src="https://github.com/user-attachments/assets/4adcf0b4-d7bc-4b99-962f-3f8392bb7164" />
+<img width="1436" height="506" alt="auth controller   song controller" src="https://github.com/user-attachments/assets/20408141-6f1a-49ab-b70a-42cd3e4be3bf" />
 <img width="1440" height="612" alt="other controllers" src="https://github.com/user-attachments/assets/ec5def9f-9225-4fd2-8b51-e3f5c76aa16d" />
 <img width="1418" height="629" alt="ADMIN -(user, coontent)" src="https://github.com/user-attachments/assets/049b62c1-edf3-4ada-aef0-aa1fa9cd8080" />
 <img width="1424" height="449" alt="other controller 2" src="https://github.com/user-attachments/assets/3389703c-f665-4e77-ab76-34674fa8843e" />
